@@ -69,7 +69,7 @@ MaaMCP 是一个 Model Context Protocol 服务器，将 MaaFramework 的强大�
 
 1. **克隆仓库**
    ```bash
-   git clone https://github.com/yourusername/MaaMCP.git
+   git clone https://github.com/MistEO/MaaMCP.git
    cd MaaMCP
    ```
 
@@ -420,7 +420,7 @@ MaaMCP is a Model Context Protocol server that exposes MaaFramework's powerful a
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/MaaMCP.git
+   git clone https://github.com/MistEO/MaaMCP.git
    cd MaaMCP
    ```
 
